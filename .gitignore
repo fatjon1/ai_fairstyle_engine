@@ -1,0 +1,14 @@
+venv/
+facefusion/
+input/
+output/
+temp/
+__pycache__/
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+*.onnx
+.DS_Store
