@@ -15,6 +15,7 @@ ENVIRONMENTS_DIR = ASSETS_DIR / "environments"
 SCENES_DIR = ASSETS_DIR / "scenes"
 RENDERS_DIR = ASSETS_DIR / "renders"
 MANIFESTS_DIR = BASE_DIR / "manifests"
+DAILY_PACKS_DIR = BASE_DIR / "daily_packs"
 LOGS_DIR = BASE_DIR / "logs"
 
 for _d in (
@@ -24,6 +25,7 @@ for _d in (
     SCENES_DIR,
     RENDERS_DIR,
     MANIFESTS_DIR,
+    DAILY_PACKS_DIR,
     LOGS_DIR,
 ):
     _d.mkdir(parents=True, exist_ok=True)

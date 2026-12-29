@@ -128,6 +128,36 @@ def init_db() -> None:
                 FOREIGN KEY (film_id) REFERENCES films(id) ON DELETE CASCADE
             );
 
+            CREATE TABLE IF NOT EXISTS series (
+                id TEXT PRIMARY KEY,
+                title TEXT NOT NULL,
+                season_number INTEGER NOT NULL DEFAULT 1,
+                main_character_id TEXT NOT NULL,
+                world_bible_json TEXT NOT NULL DEFAULT '{}',
+                status TEXT NOT NULL DEFAULT 'active',
+                compiled_movie_path TEXT DEFAULT '',
+                created_at TEXT NOT NULL,
+                updated_at TEXT NOT NULL
+            );
+
+            CREATE TABLE IF NOT EXISTS episodes (
+                id TEXT PRIMARY KEY,
+                series_id TEXT NOT NULL,
+                film_id TEXT DEFAULT '',
+                episode_number INTEGER NOT NULL,
+                title TEXT NOT NULL,
+                moral_theme TEXT NOT NULL DEFAULT '',
+                companion_name TEXT NOT NULL DEFAULT '',
+                bridge_from_prev TEXT NOT NULL DEFAULT '',
+                bridge_to_next TEXT NOT NULL DEFAULT '',
+                daily_pack_path TEXT DEFAULT '',
+                short_render_path TEXT DEFAULT '',
+                status TEXT NOT NULL DEFAULT 'planned',
+                created_at TEXT NOT NULL,
+                updated_at TEXT NOT NULL,
+                FOREIGN KEY (series_id) REFERENCES series(id) ON DELETE CASCADE
+            );
+
             CREATE TABLE IF NOT EXISTS spending_ledger (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 month_key TEXT NOT NULL,
@@ -145,6 +175,19 @@ def init_db() -> None:
             );
             """
         )
+
+        # Non-destructive continuity column migrations on shots
+        existing_cols = {r[1] for r in conn.execute("PRAGMA table_info(shots)").fetchall()}
+        for col, col_def in [
+            ("start_state", "TEXT DEFAULT ''"),
+            ("end_state", "TEXT DEFAULT ''"),
+            ("camera_motion", "TEXT DEFAULT ''"),
+            ("lighting_lock", "TEXT DEFAULT ''"),
+            ("audio_cue", "TEXT DEFAULT ''"),
+            ("last_frame_path", "TEXT DEFAULT ''"),
+        ]:
+            if col not in existing_cols:
+                conn.execute(f"ALTER TABLE shots ADD COLUMN {col} {col_def}")
 
     if not CSV_LOG_PATH.exists():
         with open(CSV_LOG_PATH, "w", newline="", encoding="utf-8") as f:

@@ -20,6 +20,8 @@ from schemas import (
 )
 from services.assembler import assemble_film
 from services.budget_manager import estimate_generation_cost, get_monthly_budget_summary
+from services.continuity_engine import list_series_episodes, seed_season_1_series
+from services.flow_packager import assemble_episode_short, compile_season_movie, extract_last_frame
 from services.character_service import (
     approve_character,
     create_character,
@@ -179,5 +181,40 @@ async def api_assemble_film(film_id: str, req: AssembleFilmRequest):
     try:
         out_path = await assemble_film(film_id=film_id, **req.model_dump())
         return {"film_id": film_id, "final_render_path": out_path}
+    except Exception as e:
+        raise HTTPException(status_code=400, detail=str(e))
+
+
+# --- Serialized Continuity Engine (Season 1 Shorts -> Long-Form Movie) ---
+@app.post("/api/series/seed-s1")
+def api_seed_season_1():
+    return seed_season_1_series()
+
+
+@app.get("/api/series/episodes")
+def api_list_episodes(series_id: str = "series_brave_baby_s1"):
+    return list_series_episodes(series_id=series_id)
+
+
+@app.post("/api/series/episodes/{episode_num}/last-frame/{shot_num}")
+def api_extract_last_frame(episode_num: int, shot_num: int, source_video: str | None = None):
+    try:
+        return extract_last_frame(episode_num=episode_num, shot_num=shot_num, source_video=source_video)
+    except Exception as e:
+        raise HTTPException(status_code=400, detail=str(e))
+
+
+@app.post("/api/series/episodes/{episode_num}/assemble")
+def api_assemble_episode(episode_num: int, bg_music: str | None = None):
+    try:
+        return assemble_episode_short(episode_num=episode_num, bg_music=bg_music)
+    except Exception as e:
+        raise HTTPException(status_code=400, detail=str(e))
+
+
+@app.post("/api/series/compile-movie")
+def api_compile_season_movie(series_id: str = "series_brave_baby_s1", bg_music: str | None = None):
+    try:
+        return compile_season_movie(series_id=series_id, bg_music=bg_music)
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
