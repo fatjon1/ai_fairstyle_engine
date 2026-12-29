@@ -12,3 +12,8 @@ __pycache__/
 *.png
 *.onnx
 .DS_Store
+.env
+film_controller/data/
+film_controller/assets/
+film_controller/logs/
+film_controller/manifests/
