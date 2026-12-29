@@ -1,0 +1,66 @@
+{
+  "series_id": "series_brave_baby_s1",
+  "episode_number": 7,
+  "title": "The Storm of Golden Leaves",
+  "moral_theme": "Never give up when the wind blows",
+  "companion_name": "The Whole Team",
+  "bridge_from_prev": "Continues directly from Ep 6 Shot 5: swirling golden leaf storm sweeps across the jungle trail.",
+  "bridge_to_next": "The leaves clear to reveal a gigantic sleepy brown bear blocking the trail with a honey pot.",
+  "shots": [
+    {
+      "shot_number": 1,
+      "start_state": "Exact continuation from Ep 6: swirling golden leaves blow across the jungle trail as Brave Baby holds his crown tight.",
+      "action": "The playful wind lifts the tiny monkey off his feet, but the tall giraffe gently catches him with her neck while the giant turtle shields Brave Baby under his sturdy mossy shell.",
+      "end_state": "Friends huddle safely together behind the giant turtle and lion as leaves swirl around.",
+      "camera_motion": "Dynamic handheld-style cinematic sweep through flying leaves.",
+      "audio_cue": "Whooshing wind, playful monkey yelp, reassuring lion hum.",
+      "shot_id": "shot_s1_ep07_01",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep06/shot5_last_frame.jpg` *(nga Episodi 06!)*",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation from Ep 6: swirling golden leaves blow across the jungle trail as Brave Baby holds his crown tight. ACTION: The playful wind lifts the tiny monkey off his feet, but the tall giraffe gently catches him with her neck while the giant turtle shields Brave Baby under his sturdy mossy shell. END FRAME: Friends huddle safely together behind the giant turtle and lion as leaves swirl around. CAMERA: Dynamic handheld-style cinematic sweep through flying leaves. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Whooshing wind, playful monkey yelp, reassuring lion hum."
+    },
+    {
+      "shot_number": 2,
+      "start_state": "Exact continuation: friends huddled safely behind the turtle as golden leaves whirl.",
+      "action": "Brave Baby refuses to hide\u2014he steps out smiling, holds up his glowing golden crown, and turns the wind into a game, catching swirling golden leaves and laughing.",
+      "end_state": "Brave Baby stands bravely giggling with golden leaves dancing in a halo around him.",
+      "camera_motion": "Heroic slow-motion push-in on Brave Baby smiling in the swirling leaves.",
+      "audio_cue": "Uplifting magical strings, bright fearless baby laughter.",
+      "shot_id": "shot_s1_ep07_02",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep07/shot1_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: friends huddled safely behind the turtle as golden leaves whirl. ACTION: Brave Baby refuses to hide\u2014he steps out smiling, holds up his glowing golden crown, and turns the wind into a game, catching swirling golden leaves and laughing. END FRAME: Brave Baby stands bravely giggling with golden leaves dancing in a halo around him. CAMERA: Heroic slow-motion push-in on Brave Baby smiling in the swirling leaves. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Uplifting magical strings, bright fearless baby laughter."
+    },
+    {
+      "shot_number": 3,
+      "start_state": "Exact continuation: golden leaves dance around laughing Brave Baby.",
+      "action": "Inspired by Brave Baby's joy, the elephant blows a playful puff of air, the parrot swirls colorful petals, and the whole team dances through the leaf storm together.",
+      "end_state": "The wind calms into a gentle shower of shimmering golden leaves falling peacefully.",
+      "camera_motion": "Joyful sweeping arc around the dancing animal team.",
+      "audio_cue": "Joyful playful flute melody, soft rustling golden leaves.",
+      "shot_id": "shot_s1_ep07_03",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep07/shot2_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: golden leaves dance around laughing Brave Baby. ACTION: Inspired by Brave Baby's joy, the elephant blows a playful puff of air, the parrot swirls colorful petals, and the whole team dances through the leaf storm together. END FRAME: The wind calms into a gentle shower of shimmering golden leaves falling peacefully. CAMERA: Joyful sweeping arc around the dancing animal team. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Joyful playful flute melody, soft rustling golden leaves."
+    },
+    {
+      "shot_number": 4,
+      "start_state": "Exact continuation: gentle golden leaves settle onto the sunlit jungle path.",
+      "action": "Sunbeams burst brightly through the clearing canopy; Brave Baby shakes a leaf off his nose and giggles as the lion gives him a proud nuzzle.",
+      "end_state": "The whole team stands refreshed on the bright sunlit trail ahead.",
+      "camera_motion": "Warm pull-back revealing the bright cleared path.",
+      "audio_cue": "Warm sunbeam chime, happy giggles.",
+      "shot_id": "shot_s1_ep07_04",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep07/shot3_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: gentle golden leaves settle onto the sunlit jungle path. ACTION: Sunbeams burst brightly through the clearing canopy; Brave Baby shakes a leaf off his nose and giggles as the lion gives him a proud nuzzle. END FRAME: The whole team stands refreshed on the bright sunlit trail ahead. CAMERA: Warm pull-back revealing the bright cleared path. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Warm sunbeam chime, happy giggles."
+    },
+    {
+      "shot_number": 5,
+      "start_state": "Exact continuation: the seven friends look down the newly cleared trail.",
+      "action": "In the final 3 seconds, the path ahead is completely blocked by a gigantic, fluffy, snoring brown bear fast asleep on his back hugging a glowing wooden honey pot.",
+      "end_state": "The giant snoring bear blocks the trail while Brave Baby and friends stare in comical awe.",
+      "camera_motion": "Slow comedic push-in toward the huge snoring bear.",
+      "audio_cue": "Deep funny comical bear snore rattling nearby leaves.",
+      "shot_id": "shot_s1_ep07_05",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep07/shot4_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: the seven friends look down the newly cleared trail. ACTION: In the final 3 seconds, the path ahead is completely blocked by a gigantic, fluffy, snoring brown bear fast asleep on his back hugging a glowing wooden honey pot. END FRAME: The giant snoring bear blocks the trail while Brave Baby and friends stare in comical awe. CAMERA: Slow comedic push-in toward the huge snoring bear. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Deep funny comical bear snore rattling nearby leaves."
+    }
+  ]
+}

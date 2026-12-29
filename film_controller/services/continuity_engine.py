@@ -7,8 +7,11 @@ and every Episode K Shot 5 ends with a visual bridge that opens Episode K+1 Shot
 """
 
 import json
+import sys
 from pathlib import Path
 from typing import Any, Dict, List
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from config import CHARACTERS_DIR, DAILY_PACKS_DIR, SCENES_DIR
 from database import get_db, utc_now

@@ -1,0 +1,66 @@
+{
+  "series_id": "series_brave_baby_s1",
+  "episode_number": 9,
+  "title": "The Stream of Fallen Stars",
+  "moral_theme": "Helping each other makes magic happen",
+  "companion_name": "The Full Jungle Team",
+  "bridge_from_prev": "Continues directly from Ep 8 Shot 5: the friends gazing at the glowing starry stream.",
+  "bridge_to_next": "The glowing stars rise into the sky and light up Brave Baby's golden crown, calling the whole jungle!",
+  "shots": [
+    {
+      "shot_number": 1,
+      "start_state": "Exact continuation from Ep 8: Brave Baby and all seven animal friends stand beside the shimmering stream of floating golden stars.",
+      "action": "Tiny glowing star-sprites bob in the water trying to float back up into the sky; Brave Baby kneels by the bank and gently scoops one up in his tiny hands with wonder.",
+      "end_state": "A warm glowing golden star floats happily right above Brave Baby's tiny palms.",
+      "camera_motion": "Magical close-up on the glowing star reflecting in Brave Baby's big brown eyes.",
+      "audio_cue": "Delicate twinkling star chimes, soft baby awe.",
+      "shot_id": "shot_s1_ep09_01",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep08/shot5_last_frame.jpg` *(nga Episodi 08!)*",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation from Ep 8: Brave Baby and all seven animal friends stand beside the shimmering stream of floating golden stars. ACTION: Tiny glowing star-sprites bob in the water trying to float back up into the sky; Brave Baby kneels by the bank and gently scoops one up in his tiny hands with wonder. END FRAME: A warm glowing golden star floats happily right above Brave Baby's tiny palms. CAMERA: Magical close-up on the glowing star reflecting in Brave Baby's big brown eyes. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Delicate twinkling star chimes, soft baby awe."
+    },
+    {
+      "shot_number": 2,
+      "start_state": "Exact continuation: glowing star hovers over Brave Baby's hands by the stream.",
+      "action": "Brave Baby giggles and gently tosses the star upward; it zooms into the sky with a sparkling trail! Seeing how to help, the elephant sprays stars skyward and the bear and giraffe lift more stars up.",
+      "end_state": "Dozens of glowing golden stars swirl upward above the laughing animal team.",
+      "camera_motion": "Sweeping upward crane shot following the rising stars.",
+      "audio_cue": "Sparkling ascending chime arpeggios, joyful giggles.",
+      "shot_id": "shot_s1_ep09_02",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep09/shot1_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: glowing star hovers over Brave Baby's hands by the stream. ACTION: Brave Baby giggles and gently tosses the star upward; it zooms into the sky with a sparkling trail! Seeing how to help, the elephant sprays stars skyward and the bear and giraffe lift more stars up. END FRAME: Dozens of glowing golden stars swirl upward above the laughing animal team. CAMERA: Sweeping upward crane shot following the rising stars. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Sparkling ascending chime arpeggios, joyful giggles."
+    },
+    {
+      "shot_number": 3,
+      "start_state": "Exact continuation: golden stars swirl upward over the valley.",
+      "action": "The monkey swings from vines tossing stars, the parrot carries a ribbon of starlight, and Brave Baby rides on the lion's back waving his hands as a rainbow aurora lights up the jungle valley.",
+      "end_state": "The entire Valley of Light glows with warm golden stars and soft rainbow aurora.",
+      "camera_motion": "Epic wide sweeping Pixar shot across the illuminated valley.",
+      "audio_cue": "Sweeping Disney-style orchestral swell, twinkling chimes.",
+      "shot_id": "shot_s1_ep09_03",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep09/shot2_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: golden stars swirl upward over the valley. ACTION: The monkey swings from vines tossing stars, the parrot carries a ribbon of starlight, and Brave Baby rides on the lion's back waving his hands as a rainbow aurora lights up the jungle valley. END FRAME: The entire Valley of Light glows with warm golden stars and soft rainbow aurora. CAMERA: Epic wide sweeping Pixar shot across the illuminated valley. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Sweeping Disney-style orchestral swell, twinkling chimes."
+    },
+    {
+      "shot_number": 4,
+      "start_state": "Exact continuation: rainbow aurora and golden stars illuminate the Valley of Light.",
+      "action": "A beam of warm golden starlight gently touches Brave Baby's tiny golden crown, making it sparkle brightly as every animal bows playfully in delight.",
+      "end_state": "Brave Baby's crown shines with soft magical golden light as he beams happily.",
+      "camera_motion": "Heroic close-up push-in on Brave Baby's sparkling crown and smile.",
+      "audio_cue": "Magical golden chord, warm joyful baby laugh.",
+      "shot_id": "shot_s1_ep09_04",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep09/shot3_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: rainbow aurora and golden stars illuminate the Valley of Light. ACTION: A beam of warm golden starlight gently touches Brave Baby's tiny golden crown, making it sparkle brightly as every animal bows playfully in delight. END FRAME: Brave Baby's crown shines with soft magical golden light as he beams happily. CAMERA: Heroic close-up push-in on Brave Baby's sparkling crown and smile. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Magical golden chord, warm joyful baby laugh."
+    },
+    {
+      "shot_number": 5,
+      "start_state": "Exact continuation: Brave Baby's sparkling golden crown lights up the valley.",
+      "action": "In the final 3 seconds, the golden beacon sends rings of shimmering light across the treetops, and dozens of cute jungle animals from every corner begin running toward the clearing for a grand celebration!",
+      "end_state": "Glowing meadow fills with arriving smiling jungle animals cheering toward Brave Baby.",
+      "camera_motion": "Grand rising aerial shot revealing the gathering jungle parade.",
+      "audio_cue": "Festive jungle drums starting up, joyful animal cheers.",
+      "shot_id": "shot_s1_ep09_05",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep09/shot4_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: Brave Baby's sparkling golden crown lights up the valley. ACTION: In the final 3 seconds, the golden beacon sends rings of shimmering light across the treetops, and dozens of cute jungle animals from every corner begin running toward the clearing for a grand celebration! END FRAME: Glowing meadow fills with arriving smiling jungle animals cheering toward Brave Baby. CAMERA: Grand rising aerial shot revealing the gathering jungle parade. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Festive jungle drums starting up, joyful animal cheers."
+    }
+  ]
+}

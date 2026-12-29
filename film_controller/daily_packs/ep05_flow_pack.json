@@ -1,0 +1,66 @@
+{
+  "series_id": "series_brave_baby_s1",
+  "episode_number": 5,
+  "title": "The Mix-Up Parrot",
+  "moral_theme": "Listening carefully solves any puzzle",
+  "companion_name": "Pip the Rainbow Parrot",
+  "bridge_from_prev": "Continues directly from Ep 4 Shot 5: Brave Baby holding the rainbow feather looking at the parrot near the crystal cave.",
+  "bridge_to_next": "Parrot leads them out to a sunny clearing where a giant baby turtle is stuck upside-down on its shell.",
+  "shots": [
+    {
+      "shot_number": 1,
+      "start_state": "Exact continuation from Ep 4: Brave Baby holds the rainbow feather as the colorful parrot flutters excitedly at the entrance of a sunlit vine arch.",
+      "action": "The silly rainbow parrot tries to guide them but keeps spinning in circles and mixing up left and right comically, making the monkey and baby giggle.",
+      "end_state": "Parrot lands dizzy on a mossy rock right in front of Brave Baby.",
+      "camera_motion": "Playful tracking of the looping parrot landing near Brave Baby.",
+      "audio_cue": "Funny fluttering wings, comical dizzy bird chirp, baby giggles.",
+      "shot_id": "shot_s1_ep05_01",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep04/shot5_last_frame.jpg` *(nga Episodi 04!)*",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation from Ep 4: Brave Baby holds the rainbow feather as the colorful parrot flutters excitedly at the entrance of a sunlit vine arch. ACTION: The silly rainbow parrot tries to guide them but keeps spinning in circles and mixing up left and right comically, making the monkey and baby giggle. END FRAME: Parrot lands dizzy on a mossy rock right in front of Brave Baby. CAMERA: Playful tracking of the looping parrot landing near Brave Baby. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Funny fluttering wings, comical dizzy bird chirp, baby giggles."
+    },
+    {
+      "shot_number": 2,
+      "start_state": "Exact continuation: dizzy rainbow parrot sits on a mossy rock in front of Brave Baby.",
+      "action": "Brave Baby gently hands back the glowing rainbow feather and puts a finger to his lips softly to listen; the parrot calms down, takes a deep breath, and happily chirps a clear musical melody.",
+      "end_state": "Calm smiling parrot perched happily on Brave Baby's outstretched arm.",
+      "camera_motion": "Soft close-up on the heartwarming moment between baby and parrot.",
+      "audio_cue": "Gentle flute-like bird melody, soft magical chime.",
+      "shot_id": "shot_s1_ep05_02",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep05/shot1_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: dizzy rainbow parrot sits on a mossy rock in front of Brave Baby. ACTION: Brave Baby gently hands back the glowing rainbow feather and puts a finger to his lips softly to listen; the parrot calms down, takes a deep breath, and happily chirps a clear musical melody. END FRAME: Calm smiling parrot perched happily on Brave Baby's outstretched arm. CAMERA: Soft close-up on the heartwarming moment between baby and parrot. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Gentle flute-like bird melody, soft magical chime."
+    },
+    {
+      "shot_number": 3,
+      "start_state": "Exact continuation: smiling parrot on Brave Baby's arm singing a clear tune.",
+      "action": "The parrot flutters gently ahead leading Brave Baby, lion, elephant, monkey, and giraffe along a glowing trail of colorful jungle flowers that bloom as they pass.",
+      "end_state": "The six friends walk joyfully down the blooming flower path.",
+      "camera_motion": "Magical sweeping steadicam following the blooming flower trail.",
+      "audio_cue": "Playful marimba and flute adventure music, chirping.",
+      "shot_id": "shot_s1_ep05_03",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep05/shot2_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: smiling parrot on Brave Baby's arm singing a clear tune. ACTION: The parrot flutters gently ahead leading Brave Baby, lion, elephant, monkey, and giraffe along a glowing trail of colorful jungle flowers that bloom as they pass. END FRAME: The six friends walk joyfully down the blooming flower path. CAMERA: Magical sweeping steadicam following the blooming flower trail. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Playful marimba and flute adventure music, chirping."
+    },
+    {
+      "shot_number": 4,
+      "start_state": "Exact continuation: the six friends walk down the blooming flower path.",
+      "action": "The parrot lands proudly on top of Brave Baby's golden crown like a royal feathered crest; Brave Baby laughs with delight as all the animals cheer.",
+      "end_state": "Brave Baby with parrot perched on his crown smiling proudly with the whole team.",
+      "camera_motion": "Joyful medium close-up pulling slightly back.",
+      "audio_cue": "Cheerful parrot whistle, happy baby laughter.",
+      "shot_id": "shot_s1_ep05_04",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep05/shot3_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: the six friends walk down the blooming flower path. ACTION: The parrot lands proudly on top of Brave Baby's golden crown like a royal feathered crest; Brave Baby laughs with delight as all the animals cheer. END FRAME: Brave Baby with parrot perched on his crown smiling proudly with the whole team. CAMERA: Joyful medium close-up pulling slightly back. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Cheerful parrot whistle, happy baby laughter."
+    },
+    {
+      "shot_number": 5,
+      "start_state": "Exact continuation: Brave Baby with parrot on his crown leading the team out of the flower path.",
+      "action": "In the final 3 seconds, the parrot points ahead into a sunlit glade where a giant adorable mossy turtle is stuck upside-down on its shiny shell, wiggling its tiny legs helplessly.",
+      "end_state": "The team stares in comical concern at the upside-down giant turtle wiggling its legs.",
+      "camera_motion": "Smooth reveal pan to the wiggling upside-down turtle.",
+      "audio_cue": "Funny wobbling shell sound, cute turtle squeak.",
+      "shot_id": "shot_s1_ep05_05",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep05/shot4_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: Brave Baby with parrot on his crown leading the team out of the flower path. ACTION: In the final 3 seconds, the parrot points ahead into a sunlit glade where a giant adorable mossy turtle is stuck upside-down on its shiny shell, wiggling its tiny legs helplessly. END FRAME: The team stares in comical concern at the upside-down giant turtle wiggling its legs. CAMERA: Smooth reveal pan to the wiggling upside-down turtle. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Funny wobbling shell sound, cute turtle squeak."
+    }
+  ]
+}

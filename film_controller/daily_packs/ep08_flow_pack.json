@@ -1,0 +1,66 @@
+{
+  "series_id": "series_brave_baby_s1",
+  "episode_number": 8,
+  "title": "The Sleepy Honey Bear",
+  "moral_theme": "Generosity opens every path",
+  "companion_name": "Barnaby the Giant Bear",
+  "bridge_from_prev": "Continues directly from Ep 7 Shot 5: gigantic snoring bear blocking the trail with his honey pot.",
+  "bridge_to_next": "Bear parts the bushes to reveal a glittering starry stream leading into the Valley of Light.",
+  "shots": [
+    {
+      "shot_number": 1,
+      "start_state": "Exact continuation from Ep 7: giant fluffy brown bear snores loudly across the jungle trail hugging a honey pot.",
+      "action": "The tiny monkey tiptoes up to tickle the bear's giant paw; the bear lets out a massive comical sneeze that blows a dandelion cloud everywhere, then rolls right back to sleep.",
+      "end_state": "Dandelion fluff floats over the giggling baby and startled monkey.",
+      "camera_motion": "Comedic medium shot capturing the giant sneeze.",
+      "audio_cue": "Comical huge bear sneeze, dandelion whoosh, baby giggles.",
+      "shot_id": "shot_s1_ep08_01",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep07/shot5_last_frame.jpg` *(nga Episodi 07!)*",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation from Ep 7: giant fluffy brown bear snores loudly across the jungle trail hugging a honey pot. ACTION: The tiny monkey tiptoes up to tickle the bear's giant paw; the bear lets out a massive comical sneeze that blows a dandelion cloud everywhere, then rolls right back to sleep. END FRAME: Dandelion fluff floats over the giggling baby and startled monkey. CAMERA: Comedic medium shot capturing the giant sneeze. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Comical huge bear sneeze, dandelion whoosh, baby giggles."
+    },
+    {
+      "shot_number": 2,
+      "start_state": "Exact continuation: dandelion fluff settles around Brave Baby and the sleeping bear.",
+      "action": "Brave Baby notices the bear's honey pot is empty! With a kind smile, Brave Baby taps the elephant and parrot, who happily gather fresh glowing jungle berries and golden honey-flowers.",
+      "end_state": "Brave Baby holds a brimming basket of glowing berries and sweet golden honey-blossoms.",
+      "camera_motion": "Warm quick-paced tracking of the friends gathering treats.",
+      "audio_cue": "Playful pizzicato strings, cheerful bird chirps.",
+      "shot_id": "shot_s1_ep08_02",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep08/shot1_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: dandelion fluff settles around Brave Baby and the sleeping bear. ACTION: Brave Baby notices the bear's honey pot is empty! With a kind smile, Brave Baby taps the elephant and parrot, who happily gather fresh glowing jungle berries and golden honey-flowers. END FRAME: Brave Baby holds a brimming basket of glowing berries and sweet golden honey-blossoms. CAMERA: Warm quick-paced tracking of the friends gathering treats. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Playful pizzicato strings, cheerful bird chirps."
+    },
+    {
+      "shot_number": 3,
+      "start_state": "Exact continuation: Brave Baby holds the sweet glowing treats near the sleeping bear's nose.",
+      "action": "A delicious golden aroma swirls up to the bear's twitching nose; his eyes pop wide open with pure joy, he sits up grinning warmly, and shares the berries with Brave Baby.",
+      "end_state": "Giant bear smiles happily eating glowing berries alongside giggling Brave Baby.",
+      "camera_motion": "Smooth close-up following the golden scent trail to the bear's smiling face.",
+      "audio_cue": "Happy sniff, magical chime, warm friendly bear chuckle.",
+      "shot_id": "shot_s1_ep08_03",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep08/shot2_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: Brave Baby holds the sweet glowing treats near the sleeping bear's nose. ACTION: A delicious golden aroma swirls up to the bear's twitching nose; his eyes pop wide open with pure joy, he sits up grinning warmly, and shares the berries with Brave Baby. END FRAME: Giant bear smiles happily eating glowing berries alongside giggling Brave Baby. CAMERA: Smooth close-up following the golden scent trail to the bear's smiling face. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Happy sniff, magical chime, warm friendly bear chuckle."
+    },
+    {
+      "shot_number": 4,
+      "start_state": "Exact continuation: happy giant bear sits smiling with Brave Baby and friends.",
+      "action": "The grateful bear gives Brave Baby a gentle giant bear-hug and happily stands up to join the team as their strongest protector.",
+      "end_state": "The giant bear stands proudly behind Brave Baby and the seven friends.",
+      "camera_motion": "Warm low-angle hero shot of the giant friendly bear.",
+      "audio_cue": "Warm brass and strings swell, joyful baby giggle.",
+      "shot_id": "shot_s1_ep08_04",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep08/shot3_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: happy giant bear sits smiling with Brave Baby and friends. ACTION: The grateful bear gives Brave Baby a gentle giant bear-hug and happily stands up to join the team as their strongest protector. END FRAME: The giant bear stands proudly behind Brave Baby and the seven friends. CAMERA: Warm low-angle hero shot of the giant friendly bear. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Warm brass and strings swell, joyful baby giggle."
+    },
+    {
+      "shot_number": 5,
+      "start_state": "Exact continuation: giant bear stands with the team on the trail.",
+      "action": "In the final 3 seconds, the bear gently parts two huge flowering bushes to reveal a breathtaking sparkling stream filled with floating golden starlight leading to the Valley of Light!",
+      "end_state": "The friends gaze in wonder at the glowing starry stream ahead.",
+      "camera_motion": "Breathtaking reveal push-through the parted bushes.",
+      "audio_cue": "Shimmering magical harp glissando, awestruck baby 'oooh'.",
+      "shot_id": "shot_s1_ep08_05",
+      "ingredients_hint": "`brave_baby_apose.jpg` + `s1_ep08/shot4_last_frame.jpg`",
+      "flow_prompt": "3D Pixar Disney animated movie scene. Brave Baby from the reference image (adorable 1-2 year old toddler boy with messy dark brown hair, tilted tiny golden crown, white tee, sky-blue overalls with a golden star patch, red sneakers). CONTINUITY START: Exact continuation: giant bear stands with the team on the trail. ACTION: In the final 3 seconds, the bear gently parts two huge flowering bushes to reveal a breathtaking sparkling stream filled with floating golden starlight leading to the Valley of Light! END FRAME: The friends gaze in wonder at the glowing starry stream ahead. CAMERA: Breathtaking reveal push-through the parted bushes. LIGHTING: Warm golden morning sunbeams filtering through lush emerald jungle canopy, soft Pixar Disney 3D feature-film lighting, rich subsurface scattering, crisp 9:16 vertical. AUDIO: Shimmering magical harp glissando, awestruck baby 'oooh'."
+    }
+  ]
+}
