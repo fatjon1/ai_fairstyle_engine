@@ -13,11 +13,18 @@ import argparse
 import asyncio
 import json
 import subprocess
+import sys
 from pathlib import Path
 from typing import Optional
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from services.gemini_tts import synthesize_gemini_tts
 
-async def _tts(text: str, voice: str, out_mp3: Path) -> None:
+
+async def _tts(text: str, voice: str, out_mp3: Path, engine: str = "gemini") -> None:
+    if engine == "gemini":
+        synthesize_gemini_tts(text=text, out_mp3=out_mp3, voice_name=voice)
+        return
     import edge_tts
 
     comm = edge_tts.Communicate(text=text, voice=voice, rate="-6%")
@@ -55,7 +62,8 @@ async def assemble_order(
     child_dir: Path,
     child_name: str,
     out_dir: Path,
-    voice: str = "sq-AL-AnilaNeural",
+    voice: str = "Aoede",
+    tts_engine: str = "gemini",
     bg_music: Optional[Path] = None,
     video_share_url: str = "https://example.com/watch/demo",
 ) -> Path:
@@ -74,7 +82,7 @@ async def assemble_order(
 
         narr_text = sh["narration_sq"].replace("{EMRI}", child_name)
         narr_mp3 = work_dir / f"narr_{num:02d}.mp3"
-        await _tts(narr_text, voice, narr_mp3)
+        await _tts(narr_text, voice, narr_mp3, engine=tts_engine)
 
         seg_out = work_dir / f"seg_{num:02d}.mp4"
         subprocess.run(
@@ -137,7 +145,8 @@ def main():
     p.add_argument("--child-dir", required=True)
     p.add_argument("--child-name", required=True)
     p.add_argument("--out-dir", required=True)
-    p.add_argument("--voice", default="sq-AL-AnilaNeural")
+    p.add_argument("--voice", default="Aoede")
+    p.add_argument("--tts-engine", default="gemini", choices=["gemini", "edge"])
     p.add_argument("--music", default=None)
     p.add_argument("--share-url", default="https://example.com/watch/demo")
     args = p.parse_args()
@@ -149,6 +158,7 @@ def main():
             child_name=args.child_name,
             out_dir=Path(args.out_dir),
             voice=args.voice,
+            tts_engine=args.tts_engine,
             bg_music=Path(args.music) if args.music else None,
             video_share_url=args.share_url,
         )

@@ -9,7 +9,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Një herë e një kohë, përtej maleve të bardha, fshihej Mbretëria e Akullit dhe Dritës.",
-      "flow_prompt": "Sweeping aerial 16:9 establishing shot flying over snow-covered pine mountains toward a breathtaking glowing crystal ice castle under twinkling northern stars. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Sweeping aerial 16:9 establishing shot flying over snow-covered pine mountains toward a breathtaking glowing crystal ice castle under twinkling northern stars. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_01.mp4"
     },
     {
@@ -19,7 +19,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Një ditë dimri, një re e ftohtë gri uli ngjyrat e ylberit dhe gjithë qyteti i akullit ra në gjumë të thellë.",
-      "flow_prompt": "Cinematic wide shot of a fairytale snowy village with frosty rooftops turning pale blue and quiet as a gentle swirling silver mist drifts across the square. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Cinematic wide shot of a fairytale snowy village with frosty rooftops turning pale blue and quiet as a gentle swirling silver mist drifts across the square. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_02.mp4"
     },
     {
@@ -29,7 +29,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "Por larg në një shtëpizë të ngrohtë, një yll i vogël i artë trokiti në dritaren e {EMRI}.",
-      "flow_prompt": "Warm cozy bedroom window at twilight: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim looks up in wide-eyed wonder as a tiny glowing golden star sprite hovers outside the frosty windowpane. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Warm cozy bedroom window at twilight: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair looks up in wide-eyed wonder as a tiny glowing golden star sprite hovers outside the frosty windowpane. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_03.mp4"
     },
     {
@@ -39,7 +39,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Ylli i artë la një gjurmë vezulluese mbi borën e freskët, duke treguar rrugën drejt pyllit të argjendtë.",
-      "flow_prompt": "Close-up low-angle shot of the glowing golden star sprite zipping playfully above fresh sparkling snow, leaving a shimmering trail of golden fairy dust. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Close-up low-angle shot of the glowing golden star sprite zipping playfully above fresh sparkling snow, leaving a shimmering trail of golden fairy dust. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_04.mp4"
     },
     {
@@ -49,7 +49,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "Me zemër plot guxim, {EMRI} veshi pelerinën magjike dhe doli jashtë duke ndjekur dritën e yllit.",
-      "flow_prompt": "Medium tracking shot in a moonlit snowy garden: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim steps bravely into the soft snow, smiling with determination while following the floating golden star. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Medium tracking shot in a moonlit snowy garden: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair steps bravely into the soft snow, smiling with determination while following the floating golden star. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_05.mp4"
     },
     {
@@ -59,7 +59,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Pemët e gjata të pishës shkëlqenin si kristale, ndërsa flokët e borës kërcenin butë në ajër.",
-      "flow_prompt": "Enchanting slow glide through a magical snow-covered pine forest where icicles shimmer like diamonds and glowing firefly-snowflakes drift past the camera. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Enchanting slow glide through a magical snow-covered pine forest where icicles shimmer like diamonds and glowing firefly-snowflakes drift past the camera. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_06.mp4"
     },
     {
@@ -69,7 +69,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Papritur, në mes të pyllit u shfaq një derë gjigande prej akulli të kaltër, e gdhendur me yje.",
-      "flow_prompt": "Dramatic low-angle reveal of a monumental ornate glowing blue ice archway and frosted crystal door standing mysteriously in the snowy forest clearing. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Dramatic low-angle reveal of a monumental ornate glowing blue ice archway and frosted crystal door standing mysteriously in the snowy forest clearing. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_07.mp4"
     },
     {
@@ -79,7 +79,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "{EMRI} zgjati dorën e vogël dhe preku derën e kristaltë — e cila u hap me një dritë të ngrohtë ylberi!",
-      "flow_prompt": "Hero medium shot: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim reaches out gently to touch the glowing carved ice door; warm golden-rainbow sparkles burst from her fingertips as the crystal doors swing open. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Hero medium shot: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair reaches out gently to touch the glowing carved ice door; warm golden-rainbow sparkles burst from her fingertips as the crystal doors swing open. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_08.mp4"
     },
     {
@@ -89,7 +89,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Përtej derës hapej një botë mahnitëse plot ura akulli, drita vezulluese dhe male kristali.",
-      "flow_prompt": "Breathtaking camera push-through the open ice doors revealing a vast sparkling frozen valley with bridges of crystal and the grand ice palace glowing in the distance. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Breathtaking camera push-through the open ice doors revealing a vast sparkling frozen valley with bridges of crystal and the grand ice palace glowing in the distance. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_09.mp4"
     },
     {
@@ -99,7 +99,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Nga pas një peme të bardhë, doli një dre i vogël borë-bardhë me brirë që shkëlqenin si argjend.",
-      "flow_prompt": "Adorable 3D Pixar white baby reindeer with tiny sparkling silver antlers stepping shyly out from behind snow-dusted pine branches, curious big brown eyes. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Adorable photorealistic real white baby reindeer calf with tiny glowing silver-frosted antlers stepping shyly out from behind snow-dusted real pine branches, expressive dark eyes. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_10.mp4"
     },
     {
@@ -109,7 +109,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "{EMRI} buzëqeshi ëmbël, u ul në gjunjë dhe e përkëdheli drerin e vogël, që u bë menjëherë shoku i saj më i mirë.",
-      "flow_prompt": "Heartwarming medium shot: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim kneels in the fluffy snow smiling warmly and gently pets the adorable white baby reindeer's nose; the reindeer nuzzles happily. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Heartwarming medium shot: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair kneels in the fluffy snow smiling warmly and gently pets the adorable white baby reindeer's nose; the reindeer nuzzles happily. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_11.mp4"
     },
     {
@@ -119,7 +119,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Një zog i vogël blu prej drite u ul mbi degën e akullt dhe këndoi një melodi që zgjoi jehonën e luginës.",
-      "flow_prompt": "Close-up of a cute glowing sapphire-blue magical robin fluttering onto a frosted crystal branch and chirping sparkling musical notes into the winter air. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Close-up of a cute glowing sapphire-blue magical robin fluttering onto a frosted crystal branch and chirping sparkling musical notes into the winter air. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_12.mp4"
     },
     {
@@ -129,7 +129,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Së bashku ata u nisën drejt Urës së Ylberit të Ngrirë, e cila lidhte pyllin me Pallatin e Akullit.",
-      "flow_prompt": "Wide scenic shot of a graceful arched bridge made of translucent ice crossing over a softly steaming turquoise winter river, magical mist rising. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Wide scenic shot of a graceful arched bridge made of translucent ice crossing over a softly steaming turquoise winter river, magical mist rising. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_13.mp4"
     },
     {
@@ -139,7 +139,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "Duke qeshur me gëzim, {EMRI} eci mbi urën e kristaltë krah drerit të bardhë, ndërsa hapat e saj ndiznin drita.",
-      "flow_prompt": "Cinematic side-tracking shot: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim walks joyfully across the translucent ice bridge beside the white baby reindeer, glowing golden ripples lighting up beneath each footstep. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Cinematic side-tracking shot: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair walks joyfully across the translucent ice bridge beside the white baby reindeer, glowing golden ripples lighting up beneath each footstep. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_14.mp4"
     },
     {
@@ -149,7 +149,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Poshtë urës, peshq të vegjël argjendi kërcenin mbi valët e kristalta duke i përshëndetur udhëtarët.",
-      "flow_prompt": "Playful downward shot of shimmering silver fish leaping joyfully out of the clear turquoise river, splashing glowing water droplets into the air. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Playful downward shot of shimmering silver fish leaping joyfully out of the clear turquoise river, splashing glowing water droplets into the air. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_15.mp4"
     },
     {
@@ -159,7 +159,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Në majë të kodrës së bardhë, një dhelpër e vogël artike luante me një top bore që rrotullohej vetë.",
-      "flow_prompt": "Cute fluffy white arctic fox cub playfully pouncing on a glowing snowball in the sunlit snow, ears twitching with excitement. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Cute fluffy white arctic fox cub playfully pouncing on a glowing snowball in the sunlit snow, ears twitching with excitement. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_16.mp4"
     },
     {
@@ -169,7 +169,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "Dhelpra e vogël vrapoi pranë {EMRI} dhe i dhuroi një fener të vogël me dritë të artë për rrugën.",
-      "flow_prompt": "Sweet close-up: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim giggles happily as the cute fluffy white arctic fox nudges a glowing miniature golden lantern into her hands. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Sweet close-up: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair giggles happily as the cute fluffy white arctic fox nudges a glowing miniature golden lantern into her hands. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_17.mp4"
     },
     {
@@ -179,7 +179,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Tani ekipi magjik ishte gati — drita e fenerit ndriçoi rrugën drejt portës madhështore të pallatit.",
-      "flow_prompt": "Epic wide shot of the grand crystalline staircase winding up to the towering glowing ice palace under a swirling pastel aurora sky. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Epic wide shot of the grand crystalline staircase winding up to the towering glowing ice palace under a swirling pastel aurora sky. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_18.mp4"
     },
     {
@@ -189,7 +189,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Brenda pallatit të kristaltë, sallat gjigande shkëlqenin si pasqyra, por ishin të qeta dhe pa ngjyra.",
-      "flow_prompt": "Majestic slow glide through a colossal cathedral-like ice palace hall with soaring crystal pillars, frozen chandeliers, and soft blue reflections. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Majestic slow glide through a colossal cathedral-like ice palace hall with soaring crystal pillars, frozen chandeliers, and soft blue reflections. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_19.mp4"
     },
     {
@@ -199,7 +199,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "{EMRI} shikoi lart plot habi, teksa feneri i saj i artë mbushi muret e akullit me shkëlqim të ngrohtë.",
-      "flow_prompt": "Dramatic low-angle medium shot inside the vast crystal hall: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim holds up the glowing golden lantern, turning around in awe as warm golden reflections dance across the ice walls. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Dramatic low-angle medium shot inside the vast crystal hall: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair holds up the glowing golden lantern, turning around in awe as warm golden reflections dance across the ice walls. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_20.mp4"
     },
     {
@@ -209,7 +209,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Në qendër të sallës qëndronte Ylli i Ylberit, i mbyllur brenda një flluske të madhe akulli të heshtur.",
-      "flow_prompt": "Cinematic push-in on a magnificent glowing seven-colored star suspended above a crystal pedestal, encased inside a smooth frosted sphere of ice. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Cinematic push-in on a magnificent glowing seven-colored star suspended above a crystal pedestal, encased inside a smooth frosted sphere of ice. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_21.mp4"
     },
     {
@@ -219,7 +219,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Një erë e ftohtë rrotulloi flokë bore nëpër sallë, duke u përpjekur ta mbante yllin në gjumë.",
-      "flow_prompt": "Swirling gust of sparkling blue snow and silver frost spiraling gracefully around the crystal pedestal inside the grand hall. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Swirling gust of sparkling blue snow and silver frost spiraling gracefully around the crystal pedestal inside the grand hall. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_22.mp4"
     },
     {
@@ -229,7 +229,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "Por {EMRI} nuk u frikësua fare — ajo buzëqeshi me guxim dhe eci drejt qendrës së sallës.",
-      "flow_prompt": "Heroic tracking shot: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim steps boldly forward through the gently swirling snowflakes toward the crystal pedestal, her blue cape fluttering cinematically, confident warm smile. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Heroic tracking shot: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair steps boldly forward through the gently swirling snowflakes toward the crystal pedestal, her blue cape fluttering cinematically, confident warm smile. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_23.mp4"
     },
     {
@@ -239,7 +239,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Dreri i bardhë dhe dhelpra e vogël qëndruan pranë saj, duke i dhënë kurajë me sytë e tyre plot dashuri.",
-      "flow_prompt": "Warm medium shot of the white baby reindeer, fluffy arctic fox, and glowing blue robin standing loyally together watching with proud encouraging expressions. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Warm medium shot of the white baby reindeer, fluffy arctic fox, and glowing blue robin standing loyally together watching with proud encouraging expressions. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_24.mp4"
     },
     {
@@ -249,7 +249,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Flluska e akullit filloi të dridhej lehtë, sikur po priste prekjen e një zemre të pastër e plot mirësi.",
-      "flow_prompt": "Extreme close-up of the frosted ice sphere around the rainbow star beginning to shimmer with warm golden cracks of light. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Extreme close-up of the frosted ice sphere around the rainbow star beginning to shimmer with warm golden cracks of light. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_25.mp4"
     },
     {
@@ -259,7 +259,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "{EMRI} afroi të dyja duart te flluska e akullit dhe pëshpëriti një dëshirë të bukur për gjithë botën.",
-      "flow_prompt": "Emotional cinematic close-up: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim places both tiny hands gently on the glowing crystal sphere, closing her eyes with a serene loving smile as warm rainbow light illuminates her face. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Emotional cinematic close-up: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair places both tiny hands gently on the glowing crystal sphere, closing her eyes with a serene loving smile as warm rainbow light illuminates her face. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_26.mp4"
     },
     {
@@ -269,7 +269,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Në atë çast, flluska e akullit u shndërrua në mijëra flutura drite që u ngritën drejt qiellit!",
-      "flow_prompt": "Spectacular magical burst: the ice sphere dissolves into thousands of glowing rainbow crystal butterflies swirling upward through the towering glass dome. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Spectacular magical burst: the ice sphere dissolves into thousands of glowing rainbow crystal butterflies swirling upward through the towering glass dome. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_27.mp4"
     },
     {
@@ -279,7 +279,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Një valë magjike me ngjyrat e ylberit shpërtheu nga kupola e pallatit dhe mbuloi gjithë horizontin!",
-      "flow_prompt": "Epic aerial shot of a breathtaking wave of glowing rainbow aurora light bursting out from the crystal palace dome and sweeping across the snowy mountains. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Epic aerial shot of a breathtaking wave of glowing rainbow aurora light bursting out from the crystal palace dome and sweeping across the snowy mountains. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_28.mp4"
     },
     {
@@ -289,7 +289,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "{EMRI} qeshi me gjithë shpirt dhe zgjati krahët ndërsa fluturat magjike kërcenin rreth saj!",
-      "flow_prompt": "Joyful 360-degree arc shot on the palace balcony: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim spins happily with arms outstretched, laughing brightly as glowing rainbow butterflies dance all around her. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Joyful 360-degree arc shot on the palace balcony: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair spins happily with arms outstretched, laughing brightly as glowing rainbow butterflies dance all around her. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_29.mp4"
     },
     {
@@ -299,7 +299,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Çatitë e ngrira të qytetit u pikturuan menjëherë me ngjyra të ngrohta — rozë, ari, kaltër dhe vjollcë!",
-      "flow_prompt": "Magical wide shot over the fairytale winter village as waves of rainbow sparkles sweep over the snowy rooftops, painting the lanterns and roofs in vibrant warm colors. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Magical wide shot over the fairytale winter village as waves of rainbow sparkles sweep over the snowy rooftops, painting the lanterns and roofs in vibrant warm colors. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_30.mp4"
     },
     {
@@ -309,7 +309,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Fenerët në çdo rrugicë u ndezën vetë, dhe lule të arta dimri çelën kudo mbi borën e butë.",
-      "flow_prompt": "Enchanting street-level glide through the waking fairytale village as golden streetlamps flare to life and glowing crystal flowers bloom magically out of the snow. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Enchanting street-level glide through the waking fairytale village as golden streetlamps flare to life and glowing crystal flowers bloom magically out of the snow. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_31.mp4"
     },
     {
@@ -319,7 +319,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "Nga ballkoni i pallatit, {EMRI} hodhi një dorë pluhuri ylberi që ndriçoi edhe yjet më të largët.",
-      "flow_prompt": "Cinematic hero shot on the crystal balcony overlooking the glowing village: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim playfully blows shimmering golden-rainbow stardust from her palms out into the starry sky. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Cinematic hero shot on the crystal balcony overlooking the glowing village: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair playfully blows shimmering golden-rainbow stardust from her palms out into the starry sky. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_32.mp4"
     },
     {
@@ -329,7 +329,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Të gjitha kafshët e pyllit — lepuj, ketra, bufë dhe drerë — dolën duke kërcyer nga gëzimi.",
-      "flow_prompt": "Joyful wide meadow scene of cute 3D Pixar woodland animals—bunnies, squirrels, baby owls, and deer—hopping and dancing happily in the glowing rainbow snow. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Joyful wide snowy meadow scene of real photorealistic woodland animals—fluffy white rabbits, red squirrels, snowy baby owls, and white deer—hopping playfully in the shimmering aurora-lit snow. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_33.mp4"
     },
     {
@@ -339,7 +339,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Mbi pallat, fishekzjarre magjike prej dritash ylberi vizatuan zemra dhe yje gjigande në qiell.",
-      "flow_prompt": "Spectacular night-sky shot of dazzling magical rainbow fireworks bursting in shapes of glowing stars and hearts behind the crystal ice castle. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Spectacular night-sky shot of dazzling magical rainbow fireworks bursting in shapes of glowing stars and hearts behind the crystal ice castle. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_34.mp4"
     },
     {
@@ -349,7 +349,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "Një kurorë e vogël prej kristali dhe drite u ul butësisht mbi kokën e {EMRI} — heroina e mbretërisë!",
-      "flow_prompt": "Magical close-up: a delicate shimmering crystal tiara floats down gently onto the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim's head, making her eyes sparkle with pure joy and pride. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Magical close-up: a delicate shimmering crystal tiara floats down gently onto the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair's head, making her eyes sparkle with pure joy and pride. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_35.mp4"
     },
     {
@@ -359,7 +359,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Muzika e gëzimit jehonte kudo në luginë, teksa gjithë mbretëria festonte rikthimin e dritës.",
-      "flow_prompt": "Sweeping crane shot over the illuminated crystal palace courtyard filled with floating golden lanterns rising peacefully into the aurora sky. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Sweeping crane shot over the illuminated crystal palace courtyard filled with floating golden lanterns rising peacefully into the aurora sky. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_36.mp4"
     },
     {
@@ -369,7 +369,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Në oborrin e madh të pallatit u shtrua një festë përrallore me drita, këngë dhe ëmbëlsira magjike.",
-      "flow_prompt": "Warm festive shot of the crystal courtyard decorated with glowing fairy lights, ice sculptures, and floating golden sparkles. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Warm festive shot of the crystal courtyard decorated with glowing fairy lights, ice sculptures, and floating golden sparkles. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_37.mp4"
     },
     {
@@ -379,7 +379,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "{EMRI} vallëzoi e lumtur në mes të oborrit me drerin e bardhë dhe dhelprën e vogël pranë saj.",
-      "flow_prompt": "Delightful medium shot: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim wearing her sparkling crystal crown dances joyfully in the glowing snow alongside the white baby reindeer and fluffy arctic fox. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Delightful medium shot: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair wearing her sparkling crystal crown dances joyfully in the glowing snow alongside the white baby reindeer and fluffy arctic fox. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_38.mp4"
     },
     {
@@ -389,7 +389,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Zogu blu i dritës fluturoi rreth tyre duke lënë pas një kurorë të bukur yjesh vezullues.",
-      "flow_prompt": "Graceful shot of the glowing blue robin swooping in joyful circles, trailing ribbons of shimmering golden stardust across the festive courtyard. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Graceful shot of the glowing blue robin swooping in joyful circles, trailing ribbons of shimmering golden stardust across the festive courtyard. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_39.mp4"
     },
     {
@@ -399,7 +399,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Kur nata u bë e qetë dhe e ëmbël, Ylli i Artë u kthye për ta shoqëruar heroinën drejt shtëpisë.",
-      "flow_prompt": "Serene shot of the friendly little golden star sprite bobbing softly near the glowing crystal doors, twinkling warmly. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Serene shot of the friendly little golden star sprite bobbing softly near the glowing crystal doors, twinkling warmly. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_40.mp4"
     },
     {
@@ -409,7 +409,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "{EMRI} i përqafoi fort shokët e saj magjikë dhe u premtoi se do t'i vizitonte sërish në ëndrrat e saj.",
-      "flow_prompt": "Touching emotional medium shot: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim gives a warm loving hug to the white baby reindeer and arctic fox, waving sweetly goodbye. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Touching emotional medium shot: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair gives a warm loving hug to the white baby reindeer and arctic fox, waving sweetly goodbye. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_41.mp4"
     },
     {
@@ -419,7 +419,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Dera e akullit u mbyll ngadalë pas një shtegu yjesh, ndërsa pylli i bardhë buzëqeshte nën hënë.",
-      "flow_prompt": "Peaceful wide shot of the ornate blue crystal doors softly closing as warm aurora light glows peacefully over the snowy pines. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Peaceful wide shot of the ornate blue crystal doors softly closing as warm aurora light glows peacefully over the snowy pines. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_42.mp4"
     },
     {
@@ -429,7 +429,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Në dhomën e ngrohtë, drita e hënës hynte butë nga dritarja, ndërsa jashtë binte borë e qetë.",
-      "flow_prompt": "Cozy peaceful bedroom interior bathed in soft moonlight, tiny magical sparkles gently fading near the frosty windowpane. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Cozy peaceful bedroom interior bathed in soft moonlight, tiny magical sparkles gently fading near the frosty windowpane. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_43.mp4"
     },
     {
@@ -439,7 +439,7 @@
       "slot_type": "PERSONALIZED",
       "duration_sec": 8,
       "narration_sq": "Dhe kështu, {EMRI} mbeti përgjithmonë Princesha më e dashur dhe më guximtare e Akullit dhe Dritës!",
-      "flow_prompt": "Warm Pixar movie finale close-up portrait: the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue winter velvet cape with silver snowflake embroidery and warm fur trim wearing her tiny glowing crystal crown smiles warmly directly at the camera, waving goodbye as slow-motion golden snowflakes drift past. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Warm Hollywood fantasy finale close-up portrait: the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair wearing a delicate real crystal tiara smiles warmly directly at the camera, waving goodbye as slow-motion real golden-lit snowflakes drift past. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "child_44.mp4"
     },
     {
@@ -449,7 +449,7 @@
       "slot_type": "TEMPLATE",
       "duration_sec": 8,
       "narration_sq": "Sepse magjia më e madhe në botë është gjithmonë mirësia dhe zemra jote e bukur!",
-      "flow_prompt": "Final cinematic pull-back rising from the glowing crystal ice castle into the vast starry northern-lights sky as golden sparkles gently fade out. High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, rich volumetric lighting, smooth 24fps film motion, no text, no watermark.",
+      "flow_prompt": "Final cinematic pull-back rising from the glowing crystal ice castle into the vast starry northern-lights sky as golden sparkles gently fade out. Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark.",
       "clip_filename": "tpl_45.mp4"
     }
   ]

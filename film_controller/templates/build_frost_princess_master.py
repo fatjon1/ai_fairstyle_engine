@@ -8,13 +8,13 @@ OUT_DIR.mkdir(parents=True, exist_ok=True)
 (OUT_DIR / "template_clips").mkdir(exist_ok=True)
 
 STYLE_LOCK = (
-    "High-budget 3D Pixar Disney animated feature film, 16:9 widescreen cinematic, "
-    "sparkling crystalline snow, warm golden lantern glow contrasting deep aurora blue ice, "
-    "rich volumetric lighting, smooth 24fps film motion, no text, no watermark."
+    "Photorealistic live-action fantasy feature film (Chronicles of Narnia / Hollywood cinema look), "
+    "shot on 35mm cinema lens, natural shallow depth of field, real glistening snow and translucent ice crystals, "
+    "warm golden lantern light contrasting deep aurora-blue twilight, realistic textures, 16:9 widescreen, no text, no watermark."
 )
 HERO_LOCK = (
-    "the adorable young princess/child hero from the reference image wearing a sparkling royal ice-blue "
-    "winter velvet cape with silver snowflake embroidery and warm fur trim"
+    "the real-life adorable young child from the reference image wearing a rich real velvet royal ice-blue "
+    "winter cloak with delicate silver snowflake embroidery and soft white fur trim, natural skin and hair"
 )
 
 # 45 shots x 8s = 360s (6:00 exact). 30 TEMPLATE + 15 PERSONALIZED interleaved evenly!
@@ -51,7 +51,7 @@ SHOTS = [
     # === ACT 2: TAKIMI ME SHOKËT MAGJIKË (01:12 - 02:24, Shots 10-18) ===
     (10, "Act 2: Shokët e Rrugës", "TEMPLATE",
      "Nga pas një peme të bardhë, doli një dre i vogël borë-bardhë me brirë që shkëlqenin si argjend.",
-     "Adorable 3D Pixar white baby reindeer with tiny sparkling silver antlers stepping shyly out from behind snow-dusted pine branches, curious big brown eyes."),
+     "Adorable photorealistic real white baby reindeer calf with tiny glowing silver-frosted antlers stepping shyly out from behind snow-dusted real pine branches, expressive dark eyes."),
     (11, "Act 2: Shokët e Rrugës", "PERSONALIZED",
      "{EMRI} buzëqeshi ëmbël, u ul në gjunjë dhe e përkëdheli drerin e vogël, që u bë menjëherë shoku i saj më i mirë.",
      f"Heartwarming medium shot: {HERO_LOCK} kneels in the fluffy snow smiling warmly and gently pets the adorable white baby reindeer's nose; the reindeer nuzzles happily."),
@@ -124,7 +124,7 @@ SHOTS = [
      f"Cinematic hero shot on the crystal balcony overlooking the glowing village: {HERO_LOCK} playfully blows shimmering golden-rainbow stardust from her palms out into the starry sky."),
     (33, "Act 4: Magjia e Ylberit", "TEMPLATE",
      "Të gjitha kafshët e pyllit — lepuj, ketra, bufë dhe drerë — dolën duke kërcyer nga gëzimi.",
-     "Joyful wide meadow scene of cute 3D Pixar woodland animals—bunnies, squirrels, baby owls, and deer—hopping and dancing happily in the glowing rainbow snow."),
+     "Joyful wide snowy meadow scene of real photorealistic woodland animals—fluffy white rabbits, red squirrels, snowy baby owls, and white deer—hopping playfully in the shimmering aurora-lit snow."),
     (34, "Act 4: Magjia e Ylberit", "TEMPLATE",
      "Mbi pallat, fishekzjarre magjike prej dritash ylberi vizatuan zemra dhe yje gjigande në qiell.",
      "Spectacular night-sky shot of dazzling magical rainbow fireworks bursting in shapes of glowing stars and hearts behind the crystal ice castle."),
@@ -159,7 +159,7 @@ SHOTS = [
      "Cozy peaceful bedroom interior bathed in soft moonlight, tiny magical sparkles gently fading near the frosty windowpane."),
     (44, "Act 5: Festa & Mbyllja", "PERSONALIZED",
      "Dhe kështu, {EMRI} mbeti përgjithmonë Princesha më e dashur dhe më guximtare e Akullit dhe Dritës!",
-     f"Warm Pixar movie finale close-up portrait: {HERO_LOCK} wearing her tiny glowing crystal crown smiles warmly directly at the camera, waving goodbye as slow-motion golden snowflakes drift past."),
+     f"Warm Hollywood fantasy finale close-up portrait: {HERO_LOCK} wearing a delicate real crystal tiara smiles warmly directly at the camera, waving goodbye as slow-motion real golden-lit snowflakes drift past."),
     (45, "Act 5: Festa & Mbyllja", "TEMPLATE",
      "Sepse magjia më e madhe në botë është gjithmonë mirësia dhe zemra jote e bukur!",
      "Final cinematic pull-back rising from the glowing crystal ice castle into the vast starry northern-lights sky as golden sparkles gently fade out."),
