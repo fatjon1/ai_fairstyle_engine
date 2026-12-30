@@ -1,6 +1,7 @@
 venv/
 .venv/
 *.db
+!LiloStudio/lilo_studio.db
 *.db-wal
 *.db-shm
 facefusion/
