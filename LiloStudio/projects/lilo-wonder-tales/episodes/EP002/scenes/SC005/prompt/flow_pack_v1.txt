@@ -1,0 +1,24 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, warm golden sunlight where appropriate, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Golden Butterfly (CHAR_GOLDEN_BUTTERFLY): Tiny magical golden butterfly with delicate transparent shimmering wings emitting warm golden light.
+- Golden Baby Dragon (CHAR_GOLDEN_DRAGON): Tiny golden baby dragon with rounded body, soft golden-yellow scales, large expressive blue eyes, two tiny horns, small rounded wings, short tail, friendly face, cute childlike proportions.
+- Lilo (CHAR_LILO): Toddler with round toddler face, rosy cheeks, short tousled wavy dark-brown hair, large brown eyes, round green glasses, rust-red short-sleeve T-shirt, medium-blue denim overalls with metal buckles and rolled cuffs, tan lace-up ankle boots, embroidered smiling orange-yellow sun on front pocket.
+
+ENVIRONMENT (ENV_GLOWING_GLADE – Lantern Glade): Small enchanted forest clearing lined with tiny hanging fairy lanterns suspended from mossy branches.
+
+CONTINUITY FROM PREVIOUS SCENE (SC004 – A Familiar Golden Friend):
+Lilo and the golden dragon pull back from their hug and look together into the dim twilight forest.
+
+SCENE 05 – INTO THE DIMMING WOODS:
+Continue as Lilo and the golden baby dragon walk carefully into Lantern Glade. Above them, mossy branches hold rows of tiny glass fairy lanterns that have gone dark. Soft blue moonlight filters through the leaves, creating a mysterious yet cozy fairy-tale night.
+
+CAMERA: Wide smooth tracking shot moving behind Lilo and the dragon into the glade.
+
+AUDIO: Soft footsteps on mossy earth, gentle night wind, mysterious celesta melody.
+
+ENDING FRAME: Lilo stops near a mossy tree trunk and tilts his head as a tiny frightened hoot echoes nearby.

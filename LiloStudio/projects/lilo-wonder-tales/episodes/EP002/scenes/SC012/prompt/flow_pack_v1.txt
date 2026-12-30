@@ -1,0 +1,26 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, warm golden sunlight where appropriate, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Little Blue Owl (CHAR_BABY_OWL): Tiny fluffy pastel-blue baby owl with a rounded plush body, soft cream-white belly feathers, large expressive golden-amber eyes, tiny feather ear tufts, small rounded wings, tiny orange beak, and cute childlike Pixar proportions.
+- Golden Baby Dragon (CHAR_GOLDEN_DRAGON): Tiny golden baby dragon with rounded body, soft golden-yellow scales, large expressive blue eyes, two tiny horns, small rounded wings, short tail, friendly face, cute childlike proportions.
+- Lilo (CHAR_LILO): Toddler with round toddler face, rosy cheeks, short tousled wavy dark-brown hair, large brown eyes, round green glasses, rust-red short-sleeve T-shirt, medium-blue denim overalls with metal buckles and rolled cuffs, tan lace-up ankle boots, embroidered smiling orange-yellow sun on front pocket.
+
+ENVIRONMENT (ENV_FIREFLY_PATH – Firefly Forest Path): Winding twilight woodland path illuminated by bioluminescent blue mushrooms, silver moss, and drifting golden fireflies.
+
+CONTINUITY FROM PREVIOUS SCENE (SC011 – Walking the Firefly Path):
+The little blue owl trips lightly over a tiny mossy root and flutters its wings clumsily.
+
+SCENE 12 – LEARNING TO BE BRAVE:
+Continue as the little blue owl lands softly on a cushion of glowing moss, looking embarrassed. The golden baby dragon giggles kindly and helps the owl up with its paw. Lilo kneels, pats the owl gently on the head, and the owl puffs up proudly with a cute determined expression.
+
+DIALOGUE (ENGLISH): Good job, little one! You are so brave!
+
+CAMERA: Medium shot at toddler eye level with warm lantern light and soft cyan mushroom bokeh.
+
+AUDIO: Cute tiny squeak, soft giggle, warm encouraging flute melody.
+
+ENDING FRAME: The little blue owl hops onto Lilo's left shoulder for a moment, peering bravely forward.

@@ -1,0 +1,24 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, warm golden sunlight where appropriate, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Little Blue Owl (CHAR_BABY_OWL): Tiny fluffy pastel-blue baby owl with a rounded plush body, soft cream-white belly feathers, large expressive golden-amber eyes, tiny feather ear tufts, small rounded wings, tiny orange beak, and cute childlike Pixar proportions.
+- Golden Baby Dragon (CHAR_GOLDEN_DRAGON): Tiny golden baby dragon with rounded body, soft golden-yellow scales, large expressive blue eyes, two tiny horns, small rounded wings, short tail, friendly face, cute childlike proportions.
+- Lilo (CHAR_LILO): Toddler with round toddler face, rosy cheeks, short tousled wavy dark-brown hair, large brown eyes, round green glasses, rust-red short-sleeve T-shirt, medium-blue denim overalls with metal buckles and rolled cuffs, tan lace-up ankle boots, embroidered smiling orange-yellow sun on front pocket.
+
+ENVIRONMENT (ENV_FIREFLY_PATH – Firefly Forest Path): Winding twilight woodland path illuminated by bioluminescent blue mushrooms, silver moss, and drifting golden fireflies.
+
+CONTINUITY FROM PREVIOUS SCENE (SC012 – Learning to Be Brave):
+The little blue owl hops onto Lilo's left shoulder for a moment, peering bravely forward.
+
+SCENE 13 – THE GLOWING MUSHROOM ARCH:
+Continue as the three friends walk beneath a natural archway of twisted mossy roots decorated with softly pulsing blue and lavender mushrooms. Warm light from Lilo's Moon Lantern blends with the cool cyan glow, illuminating smiling expressions on all three friends.
+
+CAMERA: Slow cinematic forward dolly passing under the luminous root archway.
+
+AUDIO: Magical soft humming chimes, gentle footsteps, wonder-filled strings.
+
+ENDING FRAME: Beyond the archway, the trees begin to open toward a shimmering silver horizon.

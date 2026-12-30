@@ -1,0 +1,26 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, warm golden sunlight where appropriate, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Little Blue Owl (CHAR_BABY_OWL): Tiny fluffy pastel-blue baby owl with a rounded plush body, soft cream-white belly feathers, large expressive golden-amber eyes, tiny feather ear tufts, small rounded wings, tiny orange beak, and cute childlike Pixar proportions.
+- Golden Baby Dragon (CHAR_GOLDEN_DRAGON): Tiny golden baby dragon with rounded body, soft golden-yellow scales, large expressive blue eyes, two tiny horns, small rounded wings, short tail, friendly face, cute childlike proportions.
+- Lilo (CHAR_LILO): Toddler with round toddler face, rosy cheeks, short tousled wavy dark-brown hair, large brown eyes, round green glasses, rust-red short-sleeve T-shirt, medium-blue denim overalls with metal buckles and rolled cuffs, tan lace-up ankle boots, embroidered smiling orange-yellow sun on front pocket.
+
+ENVIRONMENT (ENV_GLOWING_GLADE – Lantern Glade): Small enchanted forest clearing lined with tiny hanging fairy lanterns suspended from mossy branches.
+
+CONTINUITY FROM PREVIOUS SCENE (SC005 – Into the Dimming Woods):
+Lilo stops near a mossy tree trunk and tilts his head as a tiny frightened hoot echoes nearby.
+
+SCENE 06 – THE LITTLE BLUE OWL:
+Continue with Lilo looking gently toward a hollow at the base of a mossy oak tree. Peeking out from behind glowing ferns is a tiny fluffy pastel-blue baby owl with huge golden-amber eyes, trembling slightly and hiding its face behind one little wing.
+
+DIALOGUE (ENGLISH): Don't be afraid, little one. Why are you hiding?
+
+CAMERA: Slow cinematic push-in toward the hollow revealing the adorable frightened baby owl.
+
+AUDIO: Soft tiny owl hoot, gentle rustling leaves, tender woodwind music.
+
+ENDING FRAME: Lilo kneels softly in front of the hollow, smiling warmly at the tiny blue owl.

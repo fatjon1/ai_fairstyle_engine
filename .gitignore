@@ -1,4 +1,8 @@
 venv/
+.venv/
+*.db
+*.db-wal
+*.db-shm
 facefusion/
 input/
 output/
