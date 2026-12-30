@@ -1,11 +1,29 @@
-# AI Fairytale Production Engine
+# Lilo's Wonder Tales — Production Workspace
 
-Open-Source pipeline for creating personalized & original animated kids' fairytale videos (local + Google Colab / Kaggle).
+Simple, clean file-and-folder workflow for producing 3D animated fairytale episodes with Google Flow + FFmpeg.
 
-## Contents
-- `assemble_fairytale.py` — Local pipeline: Voice AI (`edge-tts`) + FaceFusion (`directml` GPU) + FFmpeg automatic video assembly.
-- `start_ui.bat` — One-click launcher for FaceFusion Web UI on Windows DirectML.
-- `fairytale_kaggle_colab.ipynb` — Free Kaggle/Colab T4 notebook: Character AI (`SDXL + IP-Adapter Face`) + Video AI (`LTX-Video`) + English Voice AI + `MusicGen` + FFmpeg.
-- `character_replacement_colab.ipynb` — Free Colab T4 notebook: Character Replacement on an existing clip (`rembg` + `Wan 2.1 VACE 1.3B` 8-bit low-RAM) preserving original audio.
-- `recreate_scene_by_scene_colab.ipynb` — Free Colab/Kaggle T4 notebook: 100% original scene-by-scene recreation from a YouTube reference (`yt-dlp` + `Depth Anything V2` + `Wan 2.1 VACE 1.3B` + `MusicGen`).
-- `SI_TE_KRIJOSH_VIRAL_3D_SHORTS.md` — Step-by-step guide (in Albanian) for creating viral 3D Pixar YouTube Shorts and connecting traffic to personalized fairytales.
+## Media Folder Structure (External Drive: `Lilo_Wonder_Tales/`)
+```text
+Lilo_Wonder_Tales/
+├── 00_Referenca_dhe_Branding/
+│   ├── Channel_Branding/        # YouTube Banner, Profile, Watermarks
+│   ├── Karakteret/              # Character reference sheets (Lilo, Dragon, Baby Owl...)
+│   └── Global_Flow_Prompt.txt   # Global Google Flow visual settings & identity locks
+├── EP001_Enchanted_Forest/
+│   ├── 01_Skenari_dhe_Promptet/ # Skenari_EP001.md + Promptet_EP001.md (all 45 prompts in one file)
+│   ├── 02_Klipet_45/            # 45 raw Google Flow clips (SC001..SC045)
+│   ├── 03_Video_e_Plote/        # Final 1080p mastered movie
+│   ├── 04_Shorts_9x16/          # 5 vertical YouTube Shorts
+│   └── 05_Thumbnails/           # Clean + Titled 1280x720 thumbnails
+├── EP002_Moon_Lantern/
+│   ├── 01_Skenari_dhe_Promptet/ # Skenari_EP002.md + Promptet_EP002.md (all 45 prompts in one file)
+│   ├── 02_Klipet_45/            # 45 raw Google Flow clips (SC001..SC045)
+│   ├── 03_Video_e_Plote/        # Final 1080p mastered movie
+│   ├── 04_Shorts_9x16/          # 5 vertical YouTube Shorts
+│   └── 05_Thumbnails/           # Clean + Titled 1280x720 thumbnails
+└── _TEMPLATE_EP_I_RI/           # Copy for EP003, EP004, ...
+```
+
+## Repo Contents (`ai_fairstyle_engine/`)
+- `skenaret/` — Lightweight text-only mirror of all scripts & scene prompts (`EP001`, `EP002`, `Global_Flow_Prompt.txt`).
+- `scripts/` — FFmpeg assembly, music score, and 9:16 YouTube Shorts builder scripts.
