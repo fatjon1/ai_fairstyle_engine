@@ -1,0 +1,24 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, moonlit twilight glow, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Golden Butterfly (CHAR_GOLDEN_BUTTERFLY): Tiny glowing golden fairy butterfly with translucent shimmering wings.
+
+ENVIRONMENT (ENV_TWILIGHT_GARDEN – Lilo's Cottage Garden): Cozy stone cottage nestled in the enchanted forest at twilight under a deep purple starry sky and crescent moon, warm glowing windows, wooden garden gate, and swaying garden lanterns.
+
+CONTINUITY FROM PREVIOUS SCENE (SC044 – Home Safe And Warm):
+The wooden door closes softly while warm golden light glows peacefully from the cottage windows.
+
+SCENE 45 – THE LIGHT INSIDE EVERY HEART:
+Continue from the cozy cottage nestled in the glowing enchanted forest under a sparkling starry sky and crescent moon. The camera slowly rises above the treetops, revealing the entire enchanted forest shimmering peacefully with thousands of warm golden lanterns and fireflies. Fade gently to black at the very end. No text, credits, logos, or watermarks.
+
+DIALOGUE (ENGLISH): Because even the darkest night shines bright the moment we have a kind-hearted friend beside us.
+
+CAMERA: Slow majestic crane-up rising above the cottage and the luminous night forest.
+
+AUDIO: Warm serene lullaby orchestra concluding with a soft celesta chord and gentle crickets.
+
+ENDING FRAME: Slow peaceful fade to black over the starry glowing forest.

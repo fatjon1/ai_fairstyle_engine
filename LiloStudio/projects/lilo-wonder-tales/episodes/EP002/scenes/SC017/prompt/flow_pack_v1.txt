@@ -1,0 +1,26 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, moonlit twilight glow, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Little Blue Owl (CHAR_BABY_OWL): Tiny fluffy pastel-blue baby owl with a rounded plush body, soft cream-white belly feathers, large expressive golden-amber eyes, tiny feather ear tufts, small rounded wings, tiny orange beak, and cute childlike Pixar proportions.
+- Golden Baby Dragon (CHAR_GOLDEN_DRAGON): Tiny golden baby dragon with rounded body, soft golden-yellow scales, large expressive blue eyes, two tiny horns, small rounded wings, short tail, friendly face, cute childlike proportions.
+- Lilo (CHAR_LILO): Toddler with round toddler face, rosy cheeks, short tousled wavy dark-brown hair, large brown eyes, round green glasses, rust-red short-sleeve T-shirt, medium-blue denim overalls with metal buckles and rolled cuffs, tan lace-up ankle boots, embroidered smiling orange-yellow sun on front pocket.
+
+ENVIRONMENT (ENV_MOON_LAKE – Starlight Mirror Lake): Calm enchanted twilight lake reflecting the crescent moon and thousands of stars, lined with mossy stones and giant luminous lily pads.
+
+CONTINUITY FROM PREVIOUS SCENE (SC016 – The Whispering Wind):
+Lilo steps through the glowing trees toward the shimmering silver lake.
+
+SCENE 17 – FIRST SIGHT OF STARLIGHT LAKE:
+Continue as the three friends emerge from the trees onto the mossy shore of Starlight Mirror Lake. The calm water reflects the glowing crescent moon and thousands of stars like a liquid sky. Giant glowing lily pads float gently near the bank.
+
+DIALOGUE (ENGLISH): Wow! The lake looks like a starry sky!
+
+CAMERA: Wide sweeping cinematic reveal panning across the breathtaking moonlit lake.
+
+AUDIO: Soft lapping water, shimmering harp arpeggios, magical awe-inspiring strings.
+
+ENDING FRAME: Lilo stops in amazement at the water's edge, noticing three glowing beams reflected in the lake.

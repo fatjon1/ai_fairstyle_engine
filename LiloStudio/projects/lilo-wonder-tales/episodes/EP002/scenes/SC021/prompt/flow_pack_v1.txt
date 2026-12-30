@@ -1,0 +1,24 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, moonlit twilight glow, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Little Blue Owl (CHAR_BABY_OWL): Tiny fluffy pastel-blue baby owl with a rounded plush body, soft cream-white belly feathers, large expressive golden-amber eyes, tiny feather ear tufts, small rounded wings, tiny orange beak, and cute childlike Pixar proportions.
+- Golden Baby Dragon (CHAR_GOLDEN_DRAGON): Tiny golden baby dragon with rounded body, soft golden-yellow scales, large expressive blue eyes, two tiny horns, small rounded wings, short tail, friendly face, cute childlike proportions.
+- Lilo (CHAR_LILO): Toddler with round toddler face, rosy cheeks, short tousled wavy dark-brown hair, large brown eyes, round green glasses, rust-red short-sleeve T-shirt, medium-blue denim overalls with metal buckles and rolled cuffs, tan lace-up ankle boots, embroidered smiling orange-yellow sun on front pocket.
+
+ENVIRONMENT (ENV_MOON_LAKE – Starlight Mirror Lake): Calm enchanted twilight lake reflecting the crescent moon and thousands of stars, lined with mossy stones, weeping willow, and giant luminous lily pads.
+
+CONTINUITY FROM PREVIOUS SCENE (SC020 – Stepping Stones Of Light):
+Lilo smiles gratefully and takes his first careful step onto the glowing stepping stone.
+
+SCENE 21 – REACHING THE SILVER DEWDROP:
+Continue as Lilo balances carefully across the three smooth stones with arms out slightly, carrying the Moon Lantern in one hand. He kneels gently at the last stone and extends his fingers toward the glowing Silver Moonlight Dewdrop.
+
+CAMERA: Medium close-up capturing Lilo's gentle concentration and the silver reflections on his glasses.
+
+AUDIO: Gentle water lapping, shimmering crystalline resonance, tender strings.
+
+ENDING FRAME: The Silver Moonlight Dewdrop floats delicately off the lily pad into Lilo's open palm.

@@ -1,0 +1,24 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, warm golden sunlight where appropriate, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Little Blue Owl (CHAR_BABY_OWL): Tiny fluffy pastel-blue baby owl with a rounded plush body, soft cream-white belly feathers, large expressive golden-amber eyes, tiny feather ear tufts, small rounded wings, tiny orange beak, and cute childlike Pixar proportions.
+- Golden Baby Dragon (CHAR_GOLDEN_DRAGON): Tiny golden baby dragon with rounded body, soft golden-yellow scales, large expressive blue eyes, two tiny horns, small rounded wings, short tail, friendly face, cute childlike proportions.
+- Lilo (CHAR_LILO): Toddler with round toddler face, rosy cheeks, short tousled wavy dark-brown hair, large brown eyes, round green glasses, rust-red short-sleeve T-shirt, medium-blue denim overalls with metal buckles and rolled cuffs, tan lace-up ankle boots, embroidered smiling orange-yellow sun on front pocket.
+
+ENVIRONMENT (ENV_MOON_TREE – The Ancient Moon Tree): Colossal silver-barked ancient tree in a sacred clearing with a crystalline crescent-moon lantern cradle hanging from its heart branch.
+
+CONTINUITY FROM PREVIOUS SCENE (SC034 – A Forest Full of Warmth):
+Lilo jumps lightly with excitement and claps his hands together.
+
+SCENE 35 – THE OWL'S HAPPY FLIGHT:
+Continue in the glowing Moon Tree clearing. No longer afraid of the night, the little blue owl spreads its wings proudly and flies in a joyful playful loop around Lilo and the golden dragon, trailing tiny sparkles of silver-blue stardust.
+
+CAMERA: Medium tracking shot following the little blue owl's joyful circular flight around Lilo.
+
+AUDIO: Happy melodic owl hoots, sparkling chimes, playful waltz-like woodwinds.
+
+ENDING FRAME: The little blue owl lands gently in front of Lilo and bows its tiny head gratefully.

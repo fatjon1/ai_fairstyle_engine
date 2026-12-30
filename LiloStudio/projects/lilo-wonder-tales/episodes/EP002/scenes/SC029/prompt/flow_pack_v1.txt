@@ -1,0 +1,24 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, moonlit twilight glow, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Little Blue Owl (CHAR_BABY_OWL): Tiny fluffy pastel-blue baby owl with a rounded plush body, soft cream-white belly feathers, large expressive golden-amber eyes, tiny feather ear tufts, small rounded wings, tiny orange beak, and cute childlike Pixar proportions.
+- Golden Baby Dragon (CHAR_GOLDEN_DRAGON): Tiny golden baby dragon with rounded body, soft golden-yellow scales, large expressive blue eyes, two tiny horns, small rounded wings, short tail, friendly face, cute childlike proportions.
+- Lilo (CHAR_LILO): Toddler with round toddler face, rosy cheeks, short tousled wavy dark-brown hair, large brown eyes, round green glasses, rust-red short-sleeve T-shirt, medium-blue denim overalls with metal buckles and rolled cuffs, tan lace-up ankle boots, embroidered smiling orange-yellow sun on front pocket.
+
+ENVIRONMENT (ENV_MOON_TREE – Ancient Moon Tree): Enormous silver-barked enchanted tree in the heart of the forest with luminous blue-silver leaves, mossy root steps, and an ornate crescent-moon cradle hanging from its heart branch.
+
+CONTINUITY FROM PREVIOUS SCENE (SC028 – The Ancient Moon Tree):
+Camera settles on the crescent-moon cradle waiting softly above Lilo's reach.
+
+SCENE 29 – APPROACHING THE HEART BRANCH:
+Continue as Lilo walks up the natural mossy steps formed by the giant roots of the Moon Tree, carefully holding the brilliantly glowing Moon Lantern. The golden dragon and the little blue owl flutter side by side right beside him.
+
+CAMERA: Medium tracking shot following Lilo climbing the gentle mossy root steps.
+
+AUDIO: Soft footsteps on moss, gentle wing flutters, warm anticipatory orchestral music.
+
+ENDING FRAME: Lilo reaches the top mossy ledge directly beneath the hanging crescent-moon cradle.

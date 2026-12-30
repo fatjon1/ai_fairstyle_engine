@@ -1,0 +1,26 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, moonlit twilight glow, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Little Blue Owl (CHAR_BABY_OWL): Tiny fluffy pastel-blue baby owl with a rounded plush body, soft cream-white belly feathers, large expressive golden-amber eyes, tiny feather ear tufts, small rounded wings, tiny orange beak, and cute childlike Pixar proportions.
+- Golden Baby Dragon (CHAR_GOLDEN_DRAGON): Tiny golden baby dragon with rounded body, soft golden-yellow scales, large expressive blue eyes, two tiny horns, small rounded wings, short tail, friendly face, cute childlike proportions.
+- Lilo (CHAR_LILO): Toddler with round toddler face, rosy cheeks, short tousled wavy dark-brown hair, large brown eyes, round green glasses, rust-red short-sleeve T-shirt, medium-blue denim overalls with metal buckles and rolled cuffs, tan lace-up ankle boots, embroidered smiling orange-yellow sun on front pocket.
+
+ENVIRONMENT (ENV_MOON_LAKE – Starlight Mirror Lake): Calm enchanted twilight lake reflecting the crescent moon and thousands of stars, lined with mossy stones, weeping willow, and giant luminous lily pads.
+
+CONTINUITY FROM PREVIOUS SCENE (SC023 – The Weeping Willow Hollow):
+Lilo gently parts the glowing willow vines with his hand to peek inside.
+
+SCENE 24 – THE OWL'S BRAVE FLIGHT:
+Continue inside the willow hollow. High up on a delicate crystal shelf rests the glowing Aqua Starlight Dewdrop—too narrow for Lilo or the dragon to climb. The little blue owl takes a deep brave breath, spreads its small blue wings, and flutters steadily upward toward the glowing orb.
+
+DIALOGUE (ENGLISH): You can do it, little one!
+
+CAMERA: Medium low-angle shot tracking upward with the little blue owl's brave flight.
+
+AUDIO: Soft determined owl hoot, gentle wingbeats, inspiring gentle orchestral rise.
+
+ENDING FRAME: The little blue owl gently cradles the Aqua Starlight Dewdrop in its tiny feet and glides back down.

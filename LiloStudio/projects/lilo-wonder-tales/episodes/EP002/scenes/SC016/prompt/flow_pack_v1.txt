@@ -1,0 +1,25 @@
+Create an 8-second, 16:9 cinematic 3D animated feature-film clip at the highest available quality, 24 fps if supported.
+Use the uploaded World Style Bible images as permanent visual references. Use the uploaded Lilo character reference as the exact identity reference whenever Lilo appears.
+Maintain the same storybook fantasy world, detailed vegetation, moonlit twilight glow, volumetric lighting, realistic shadows, expressive animation, smooth cinematic camera movement, and consistent color grading.
+Maintain character designs, proportions, clothing, colors, and facial features consistently.
+No subtitles, captions, visible text, logos, or watermarks. Do not introduce additional cast characters.
+
+CHARACTER IDENTITY LOCKS:
+- Little Blue Owl (CHAR_BABY_OWL): Tiny fluffy pastel-blue baby owl with a rounded plush body, soft cream-white belly feathers, large expressive golden-amber eyes, tiny feather ear tufts, small rounded wings, tiny orange beak, and cute childlike Pixar proportions.
+- Golden Baby Dragon (CHAR_GOLDEN_DRAGON): Tiny golden baby dragon with rounded body, soft golden-yellow scales, large expressive blue eyes, two tiny horns, small rounded wings, short tail, friendly face, cute childlike proportions.
+- Lilo (CHAR_LILO): Toddler with round toddler face, rosy cheeks, short tousled wavy dark-brown hair, large brown eyes, round green glasses, rust-red short-sleeve T-shirt, medium-blue denim overalls with metal buckles and rolled cuffs, tan lace-up ankle boots, embroidered smiling orange-yellow sun on front pocket.
+- Golden Butterfly (CHAR_GOLDEN_BUTTERFLY): Tiny glowing golden fairy butterfly with translucent shimmering wings.
+
+ENVIRONMENT (ENV_FIREFLY_PATH – Firefly Forest Path): Winding twilight forest trail with mossy roots, glowing blue-cyan mushrooms, and floating golden fireflies.
+
+CONTINUITY FROM PREVIOUS SCENE (SC015 – A Funny Shadow):
+All three friends laugh together on the wooden bridge, holding the warmly glowing Moon Lantern.
+
+SCENE 16 – THE WHISPERING WIND:
+Continue stepping off the far end of the bridge. A gentle silver breeze sweeps through the tall grass, carrying glowing dandelion seeds across the path. The golden butterfly circles the Moon Lantern once and darts ahead toward a shimmering clearing.
+
+CAMERA: Smooth rear tracking shot following the glowing dandelion seeds and butterfly.
+
+AUDIO: Soft breeze rustling leaves, twinkling wind-chime tones, airy strings.
+
+ENDING FRAME: Lilo shields his eyes gently from the sparkles and sees a vast glowing lake through the trees.
